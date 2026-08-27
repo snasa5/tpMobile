@@ -1,0 +1,15 @@
+# Flutter
+build/
+.dart_tool/
+.env
+
+# Android & iOS (generated folders)
+android/
+ios/
+
+# IDE
+.idea/
+.vscode/
+
+# Other
+pubspec.lock
